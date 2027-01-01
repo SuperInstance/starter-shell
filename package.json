@@ -1,14 +1,14 @@
 {
   "name": "@superinstance/starter-shell",
-  "version": "0.1.2",
-  "description": "Starter shell \u2014 bootstrap CLI for the SuperInstance fleet. Detects hardware, spawns the agent loop, wires PLATO and keel. This npm package wraps the Python distribution.",
+  "version": "0.1.4",
+  "description": "Starter shell — bootstrap CLI for the SuperInstance fleet. Detects hardware, spawns the agent loop, wires PLATO and keel. This npm package wraps the Python distribution.",
   "main": "index.js",
   "bin": {
     "starter-shell": "bin/starter-shell.js"
   },
   "scripts": {
     "postinstall": "pip install starter-shell==0.1.1",
-    "test": "echo 'See https://pypi.org/project/starter-shell/ for tests'"
+    "test": "node --test test/publish.test.mjs"
   },
   "keywords": [
     "superinstance",
@@ -31,6 +31,7 @@
   },
   "files": [
     "bin/",
+    "index.js",
     "README.md"
   ],
   "bugs": {
